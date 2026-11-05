@@ -63,7 +63,7 @@ Student of Systems Analysis and Development with a strong interest in software e
     title="Kotlin"
     width="30px" 
     style="padding-right: 10px;" 
-    src="https://vectorlogo.zone" 
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/kotlin/kotlin-original.svg" 
 />
 
 <img 
