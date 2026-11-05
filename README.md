@@ -59,6 +59,15 @@ Student of Systems Analysis and Development with a strong interest in software e
 
 <img 
     align="left" 
+    alt="Kotlin" 
+    title="Kotlin"
+    width="30px" 
+    style="padding-right: 10px;" 
+    src="https://jsdelivr.net" 
+/>
+
+<img 
+    align="left" 
     alt="Pandas" 
     title="Pandas"
     width="30px" 
