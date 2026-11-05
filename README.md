@@ -99,7 +99,7 @@ Student of Systems Analysis and Development with a strong interest in software e
 ---
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=NicoleHsilva&rank_icon=github&show_icons=true&theme=radical&count_private=true">
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=NicoleHsilva&layout=compact&theme=radical&count_private=true">
-  <img align="center" alt="Top Language" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=NicoleHsilva&theme=radical"/>
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=NicoleHsilva&rank_icon=github&show_icons=true&theme=radical">
+  <br>
+  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=NicoleHsilva&layout=compact&theme=radical">
 </div>
