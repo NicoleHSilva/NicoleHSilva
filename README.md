@@ -2,7 +2,7 @@
 
 <div align="center" width="100%">
   
-  <img src="https://readme-typing-svg.demolab.com?font=Iosevka&color=f8418b&width=900&size=22&center=true&lines=Be+Welcome!;I+am+20+years+old!;I+am+also+an+artist;" alt="Typing SVG"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Iosevka&color=f8418b&width=900&size=22&center=true&lines=Be+Welcome!;I+am+21+years+old!;I+am+also+an+artist;" alt="Typing SVG"/>
 </div>
 
 <br>
