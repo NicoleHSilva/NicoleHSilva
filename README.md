@@ -19,4 +19,29 @@ Student of Systems Analysis and Development with a strong interest in software e
 
 ### 🤖 Linguagens e Tecnologias
 
-<div
+<div align="center">
+  <img src="./assets/floating-skills.svg" alt="Linguagens e tecnologias" width="100%"/>
+</div>
+
+---
+
+<div align="center">
+<table>
+  <tr>
+    <td align="center">
+      <img height="180" src="https://github-readme-stats-two-nu-4enfq389jr.vercel.app/api/top-langs/?username=NicoleHsilva&layout=compact&theme=radical&count_private=true">
+    </td>
+    <td align="center">
+      <img height="180" alt="Top Language" src="http://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=NicoleHsilva&theme=radical"/>
+    </td>
+  </tr>
+</table>
+</div>
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/NicoleHsilva/NicoleHsilva/output/github-snake-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/NicoleHsilva/NicoleHsilva/output/github-snake.svg">
+    <img alt="Cobrinha das contribuições" src="https://raw.githubusercontent.com/NicoleHsilva/NicoleHsilva/output/github-snake.svg">
+  </picture>
+</div>
