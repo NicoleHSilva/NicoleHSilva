@@ -19,12 +19,4 @@ Student of Systems Analysis and Development with a strong interest in software e
 
 ### 🤖 Linguagens e Tecnologias
 
-<div align="center">
-  <img src="./assets/floating-skills.svg" alt="Linguagens e tecnologias" width="100%"/>
-</div>
-
----
-
-<div align="center">
-  <img height="180" src="https://github-readme-stats-two-nu-4enfq389jr.vercel.app/api/top-langs/?username=NicoleHsilva&layout=compact&theme=radical&count_private=true">
-  <img height="180" alt="Profile details" src="https://github-profile-summary-cards.vercel.a
+<div
