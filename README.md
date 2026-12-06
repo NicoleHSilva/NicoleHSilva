@@ -19,9 +19,7 @@ Student of Systems Analysis and Development with a strong interest in software e
 
 ### 🤖 Linguagens e Tecnologias
 
-<div align="center">
-  <img src="./assets/floating-skills.svg" alt="Linguagens e tecnologias" width="100%"/>
-</div>
+<img src="./assets/floating-skills.svg" alt="Linguagens e tecnologias"/>
 
 ---
 
