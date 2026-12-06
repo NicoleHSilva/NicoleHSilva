@@ -19,8 +19,7 @@ Student of Systems Analysis and Development with a strong interest in software e
 
 ### 🤖 Linguagens e Tecnologias
 
-<img src="./assets/floating-skills.svg" alt="Linguagens e tecnologias"/>
-
+<img src="https://raw.githubusercontent.com/NicoleHsilva/NicoleHsilva/main/assets/floating-skills.svg?v=2" alt="Linguagens e tecnologias" width="500"/>
 ---
 
 <div align="center">
